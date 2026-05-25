@@ -2,6 +2,8 @@
 
 A modern, responsive chess game built with React, TypeScript, and Tailwind CSS. Play against a computer opponent with adjustable difficulty levels or challenge a friend in local 1v1 mode.
 
+<img width="1873" height="888" alt="image" src="https://github.com/user-attachments/assets/16e40414-af5a-4932-bae9-bf7ed343fe0c" />
+
 ## Features
 
 - **Interactive Chessboard** – Drag-and-drop piece movement with visual feedback
